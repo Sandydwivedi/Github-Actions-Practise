@@ -13,6 +13,14 @@ jobs:
      - name: Checkout/clone the repo
        uses: actions/checkout@v6
 
+     - name: Set up Python
+       uses: actions/setup-python@v5
+       with:
+          python-version: '3.12' # Specify the version you need
+
+     - name: Verify Python version
+       run: python --version
+
      - name: Install Linter
        run: pip install ruff
 
