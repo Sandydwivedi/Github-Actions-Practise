@@ -1,0 +1,27 @@
+# Workflow
+# Should have name
+name: Say-hello-workflow
+on: workflow_dispatch
+
+# jobs
+jobs:
+  say-hello:
+      runs-on: ubuntu-latest
+
+## steps
+      steps:
+        - name: Say hello to new users
+          run: echo "My name is Sandy"
+
+        - name: Greeting
+          run: echo "Good Morning"
+
+  say-bye:
+       runs-on: ubuntu-latest
+
+       steps:
+         - name: Say bye to everyone
+           run : echo "Bye Bye my users from sandy"
+
+
+## actions
