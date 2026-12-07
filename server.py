@@ -1,3 +1,5 @@
+# import necessary modules
+
 # for implementing the HTTP Web servers
 import http.server
 
@@ -13,9 +15,8 @@ import socketserver
 # to display a Web-based documents to users
 import webbrowser
 
-# convert into png format
-import png
-
+# to generate qrcode
+import pyqrcode
 
 
 # assigning the appropriate port value
