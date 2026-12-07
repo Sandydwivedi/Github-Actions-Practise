@@ -18,7 +18,6 @@ import webbrowser
 # to generate qrcode
 import pyqrcode
 
-
 # assigning the appropriate port value
 PORT = 8010
 # this finds the name of the computer user
