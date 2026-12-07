@@ -38,7 +38,7 @@ Handler = http.server.SimpleHTTPRequestHandler
 hostname = socket.gethostname()
 
 
-# finding the IP address of the PC
+# finding the IP address of my pc
 s = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
 s.connect(("8.8.8.8", 80))
 IP = "http://" + s.getsockname()[0] + ":" + str(PORT)
