@@ -1,7 +1,8 @@
-# import necessary modules
-
 # for implementing the HTTP Web servers
 import http.server
+
+# to access operating system control
+import os
 
 # provides access to the BSD socket interface
 import socket
@@ -12,16 +13,12 @@ import socketserver
 # to display a Web-based documents to users
 import webbrowser
 
-# to generate qrcode
-import pyqrcode
-from pyqrcode import QRCode
-
 # convert into png format
 import png
 
-# to access operating system control
-import os
-
+# to generate qrcode
+import pyqrcode
+from pyqrcode import QRCode
 
 # assigning the appropriate port value
 PORT = 8010
