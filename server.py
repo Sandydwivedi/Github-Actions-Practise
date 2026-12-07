@@ -16,9 +16,7 @@ import webbrowser
 # convert into png format
 import png
 
-# to generate qrcode
-import pyqrcode
-from pyqrcode import QRCode
+
 
 # assigning the appropriate port value
 PORT = 8010
