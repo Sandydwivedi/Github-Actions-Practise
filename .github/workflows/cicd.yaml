@@ -35,7 +35,7 @@ jobs:
        runs-on: ubuntu-latest
        steps:
          - name: "Deploying the code"
-           run: "Deploying the latest changes"
+           run: echo "Deploying the latest changes..."
            
       
 
